@@ -84,12 +84,12 @@ class MainWindow(QMainWindow):
         row1.addWidget(QLabel("Source:"))
         self.source_combo = QComboBox()
         self.source_combo.addItems(["Manual", "PDB", "UniProt", "Auto-detect"])
-        self.source_combo.setCurrentIndex(0)
+        self.source_combo.setCurrentIndex(3)
         row1.addWidget(self.source_combo)
 
         row1.addWidget(QLabel("Code:"))
         self.code_edit = QLineEdit()
-        self.code_edit.setPlaceholderText("e.g. 1UBQ or P0CG48")
+        self.code_edit.setPlaceholderText("e.g. 3K54 or Q06187")
         self.code_edit.setFixedWidth(180)
         row1.addWidget(self.code_edit)
 
